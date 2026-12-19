@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Vendor Performance Analysis</title>
+  <desc id="desc">A modern navy and teal banner with abstract analytics bars and database motifs.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101B35"/>
+      <stop offset="100%" stop-color="#163E59"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#27C3B5"/>
+      <stop offset="100%" stop-color="#79E0C9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <circle cx="1050" cy="80" r="190" fill="#27C3B5" opacity=".08"/>
+  <circle cx="1120" cy="270" r="150" fill="#79E0C9" opacity=".06"/>
+  <g opacity=".22" stroke="#8DDDD3" stroke-width="1">
+    <path d="M760 45H1160 M760 95H1160 M760 145H1160 M760 195H1160 M760 245H1160"/>
+    <path d="M810 25V275 M880 25V275 M950 25V275 M1020 25V275 M1090 25V275 M1160 25V275"/>
+  </g>
+  <g transform="translate(830 70)">
+    <rect x="0" y="125" width="54" height="85" rx="8" fill="#27C3B5"/>
+    <rect x="78" y="85" width="54" height="125" rx="8" fill="#42D1BF"/>
+    <rect x="156" y="35" width="54" height="175" rx="8" fill="#79E0C9"/>
+    <path d="M10 90L70 60L125 70L185 10" fill="none" stroke="#F4C76B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="185" cy="10" r="7" fill="#F4C76B"/>
+  </g>
+  <g transform="translate(70 78)">
+    <text x="0" y="18" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="4" fill="#79E0C9">DATA ANALYTICS PROJECT</text>
+    <text x="0" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700" fill="#FFFFFF">Vendor Performance</text>
+    <text x="0" y="145" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700" fill="#FFFFFF">Analysis</text>
+    <rect x="0" y="172" width="110" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="0" y="213" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#C6D7E6">Python  •  SQL  •  SQLite  •  Jupyter  •  Logging</text>
+  </g>
+</svg>
