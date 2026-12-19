@@ -143,7 +143,3 @@ Logs are written to the `logs/` directory:
 ## License
 
 This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-
-<p align="center">
-  <img src="assets/mit-license.svg" alt="MIT License - Copyright 2026 Ahmad Ali" width="420">
-</p>
